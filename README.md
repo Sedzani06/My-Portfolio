@@ -20,7 +20,7 @@ It is fully responsive and works across different devices, including mobile phon
 
 ## How to View the Portfolio
 You can view the live version here:  
-https://24000722.github.io/my-portfolio/
+https://sedzani06.github.io/My-Portfolio/
 
 ## Author
 **Tendani Sedzani**
